@@ -1,0 +1,2843 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday AMMA ❤️</title>
+
+<style>
+
+/* =========================================================
+   RESET
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+}
+
+body{
+    font-family:
+        "Segoe UI",
+        "Noto Sans Sinhala",
+        Arial,
+        sans-serif;
+
+    overflow:hidden;
+
+    color:#573d47;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffe4ed,
+            #fff5d9,
+            #e1f5ff
+        );
+}
+
+
+/* =========================================================
+   BALLOONS
+========================================================= */
+
+.balloons{
+    position:fixed;
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:1;
+}
+
+.balloon{
+    position:absolute;
+
+    bottom:-160px;
+
+    width:52px;
+    height:68px;
+
+    border-radius:
+        50% 50% 45% 45%;
+
+    opacity:.65;
+
+    animation:
+        balloonFloat 15s linear infinite;
+}
+
+.balloon::before{
+    content:"";
+
+    position:absolute;
+
+    bottom:-8px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    border-left:
+        7px solid transparent;
+
+    border-right:
+        7px solid transparent;
+
+    border-top:
+        12px solid currentColor;
+}
+
+.balloon::after{
+    content:"";
+
+    position:absolute;
+
+    width:1px;
+    height:100px;
+
+    background:
+        rgba(70,70,70,.25);
+
+    left:50%;
+    top:67px;
+}
+
+.balloon:nth-child(1){
+    left:3%;
+    background:#ff8fab;
+    color:#ff8fab;
+    animation-delay:0s;
+}
+
+.balloon:nth-child(2){
+    left:18%;
+    background:#ffd166;
+    color:#ffd166;
+    animation-delay:4s;
+}
+
+.balloon:nth-child(3){
+    left:35%;
+    background:#90dbf4;
+    color:#90dbf4;
+    animation-delay:7s;
+}
+
+.balloon:nth-child(4){
+    left:52%;
+    background:#cdb4db;
+    color:#cdb4db;
+    animation-delay:2s;
+}
+
+.balloon:nth-child(5){
+    left:70%;
+    background:#ffafcc;
+    color:#ffafcc;
+    animation-delay:6s;
+}
+
+.balloon:nth-child(6){
+    left:87%;
+    background:#a8dadc;
+    color:#a8dadc;
+    animation-delay:9s;
+}
+
+@keyframes balloonFloat{
+
+    0%{
+        transform:
+            translateY(0)
+            rotate(-5deg);
+    }
+
+    50%{
+        transform:
+            translate(25px,-55vh)
+            rotate(6deg);
+    }
+
+    100%{
+        transform:
+            translate(-20px,-120vh)
+            rotate(-5deg);
+    }
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.intro{
+    position:fixed;
+
+    inset:0;
+
+    z-index:1000;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,228,237,.98),
+            rgba(255,245,217,.98)
+        );
+
+    transition:
+        opacity .7s ease,
+        visibility .7s ease;
+}
+
+.intro.hide{
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+}
+
+.intro-card{
+    width:min(650px,94%);
+
+    padding:
+        45px 30px;
+
+    text-align:center;
+
+    background:
+        rgba(255,255,255,.9);
+
+    backdrop-filter:
+        blur(20px);
+
+    border-radius:38px;
+
+    box-shadow:
+        0 25px 80px
+        rgba(80,40,60,.2);
+}
+
+.intro-gift{
+    font-size:90px;
+
+    animation:
+        giftFloat 1.5s
+        ease-in-out
+        infinite;
+}
+
+@keyframes giftFloat{
+
+    0%,100%{
+        transform:
+            translateY(0)
+            rotate(0);
+    }
+
+    50%{
+        transform:
+            translateY(-12px)
+            rotate(5deg);
+    }
+}
+
+.intro-card h1{
+    color:#b84769;
+
+    font-size:
+        clamp(
+            2rem,
+            6vw,
+            3.6rem
+        );
+
+    margin:15px 0;
+}
+
+.intro-card p{
+    font-size:
+        clamp(
+            1rem,
+            2.5vw,
+            1.2rem
+        );
+
+    line-height:1.8;
+}
+
+.intro-buttons{
+    margin-top:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    min-height:60px;
+}
+
+.yes,
+.no{
+    border:none;
+
+    padding:
+        14px 34px;
+
+    border-radius:30px;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+.yes{
+    background:#c95b7c;
+
+    color:white;
+
+    box-shadow:
+        0 10px 25px
+        rgba(190,70,110,.25);
+
+    transition:.3s;
+}
+
+.yes:hover{
+    transform:
+        translateY(-4px)
+        scale(1.06);
+
+    background:#b84769;
+}
+
+.no{
+    background:#eeeeee;
+
+    color:#666;
+
+    transition:
+        left .25s ease,
+        top .25s ease;
+}
+
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+.main{
+    position:fixed;
+
+    inset:0;
+
+    z-index:5;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.main-card{
+    position:relative;
+
+    z-index:10;
+
+    width:min(760px,92%);
+
+    min-height:570px;
+
+    padding:
+        35px 25px 190px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:
+        rgba(255,255,255,.68);
+
+    backdrop-filter:
+        blur(18px);
+
+    border-radius:42px;
+
+    box-shadow:
+        0 25px 80px
+        rgba(70,40,60,.17);
+}
+
+.cake{
+    font-size:70px;
+
+    animation:
+        cakeFloat 2s
+        ease-in-out
+        infinite;
+}
+
+@keyframes cakeFloat{
+
+    0%,100%{
+        transform:
+            translateY(0);
+    }
+
+    50%{
+        transform:
+            translateY(-10px);
+    }
+}
+
+.main-card h1{
+    color:#b84769;
+
+    font-size:
+        clamp(
+            2.8rem,
+            8vw,
+            5.5rem
+        );
+
+    line-height:1.05;
+
+    margin:
+        10px 0 20px;
+}
+
+.main-card p{
+    max-width:580px;
+
+    font-size:
+        clamp(
+            1rem,
+            2.2vw,
+            1.2rem
+        );
+
+    line-height:1.8;
+}
+
+.hint{
+    margin-top:20px;
+
+    opacity:.7;
+
+    font-size:.95rem;
+}
+
+
+/* =========================================================
+   GIFT BOXES
+========================================================= */
+
+.gifts{
+    position:absolute;
+
+    bottom:25px;
+
+    left:50%;
+
+    transform:
+        translateX(-50%);
+
+    width:min(600px,90%);
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:35px;
+}
+
+.gift{
+    width:135px;
+    height:135px;
+
+    border:none;
+
+    border-radius:28px;
+
+    background:
+        rgba(255,255,255,.96);
+
+    box-shadow:
+        0 15px 35px
+        rgba(70,40,60,.2);
+
+    cursor:pointer;
+
+    font-size:70px;
+
+    transition:
+        transform .4s
+        cubic-bezier(.2,.8,.3,1),
+        box-shadow .4s;
+}
+
+.gift:hover{
+    transform:
+        translateY(-25px)
+        scale(1.12)
+        rotate(-5deg);
+
+    box-shadow:
+        0 30px 60px
+        rgba(70,40,60,.3);
+}
+
+.gift:active{
+    transform:
+        translateY(-10px)
+        scale(.95);
+}
+
+
+/* =========================================================
+   MUSIC
+========================================================= */
+
+.music{
+    position:fixed;
+
+    top:18px;
+    right:18px;
+
+    z-index:500;
+
+    width:54px;
+    height:54px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#c95b7c;
+
+    color:white;
+
+    font-size:21px;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 10px 25px
+        rgba(60,30,50,.2);
+}
+
+
+/* =========================================================
+   POPUP PAGE
+========================================================= */
+
+.page{
+    position:fixed;
+
+    inset:0;
+
+    z-index:300;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    background:
+        rgba(40,25,35,.48);
+
+    backdrop-filter:
+        blur(10px);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.4s;
+}
+
+.page.active{
+    opacity:1;
+
+    visibility:visible;
+}
+
+.page-card{
+    position:relative;
+
+    width:min(820px,96%);
+
+    max-height:90vh;
+
+    overflow:auto;
+
+    padding:
+        42px 25px 30px;
+
+    background:
+        rgba(255,255,255,.98);
+
+    border-radius:35px;
+
+    box-shadow:
+        0 30px 90px
+        rgba(50,25,40,.3);
+
+    transform:
+        scale(.8)
+        translateY(30px);
+
+    transition:.4s;
+}
+
+.page.active .page-card{
+    transform:
+        scale(1)
+        translateY(0);
+}
+
+.close{
+    position:absolute;
+
+    top:13px;
+    right:17px;
+
+    width:42px;
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ffe5ec;
+
+    color:#b84769;
+
+    font-size:25px;
+
+    cursor:pointer;
+
+    z-index:20;
+
+    transition:.3s;
+}
+
+.close:hover{
+    transform:
+        rotate(90deg);
+}
+
+.page-title{
+    text-align:center;
+
+    color:#b84769;
+
+    font-size:
+        clamp(
+            2rem,
+            6vw,
+            3.5rem
+        );
+
+    margin-bottom:25px;
+}
+
+
+/* =========================================================
+   MESSAGE
+========================================================= */
+
+.message{
+    text-align:center;
+
+    padding:
+        10px 20px 20px;
+}
+
+.message p{
+    font-size:1.05rem;
+
+    line-height:2;
+
+    max-width:650px;
+
+    margin:auto;
+}
+
+
+/* =========================================================
+   INSTAGRAM GALLERY
+========================================================= */
+
+.gallery-wrapper{
+    width:100%;
+
+    max-width:700px;
+
+    margin:auto;
+}
+
+.instagram-card{
+    width:100%;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    border:
+        1px solid #e9e9e9;
+
+    box-shadow:
+        0 15px 45px
+        rgba(50,30,40,.12);
+}
+
+
+/* Instagram header */
+
+.instagram-header{
+    height:62px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:
+        10px 15px;
+
+    border-bottom:
+        1px solid #eeeeee;
+}
+
+.profile{
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    font-size:21px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffd166,
+            #ff8fab,
+            #cdb4db
+        );
+}
+
+.profile-info{
+    margin-left:11px;
+
+    text-align:left;
+}
+
+.profile-name{
+    font-weight:700;
+
+    font-size:14px;
+}
+
+.profile-sub{
+    font-size:11px;
+
+    color:#888;
+}
+
+
+/* =========================================================
+   MAIN GALLERY IMAGE
+========================================================= */
+
+.gallery-image-area{
+    position:relative;
+
+    width:100%;
+
+    aspect-ratio:
+        4 / 3;
+
+    background:#f5f1f3;
+
+    overflow:hidden;
+}
+
+.gallery-image{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    cursor:zoom-in;
+
+    opacity:1;
+
+    transform:scale(1);
+
+    transition:
+        opacity .45s ease,
+        transform .6s ease;
+}
+
+.gallery-image.changing{
+    opacity:0;
+
+    transform:
+        scale(1.06);
+}
+
+
+/* =========================================================
+   ARROWS
+========================================================= */
+
+.gallery-arrow{
+    position:absolute;
+
+    top:50%;
+
+    transform:
+        translateY(-50%);
+
+    width:45px;
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:
+        rgba(255,255,255,.86);
+
+    box-shadow:
+        0 5px 20px
+        rgba(0,0,0,.15);
+
+    font-size:23px;
+
+    cursor:pointer;
+
+    z-index:5;
+
+    transition:.25s;
+}
+
+.gallery-arrow:hover{
+    background:white;
+
+    transform:
+        translateY(-50%)
+        scale(1.1);
+}
+
+.prev{
+    left:15px;
+}
+
+.next{
+    right:15px;
+}
+
+
+/* =========================================================
+   INSTAGRAM CONTROLS
+========================================================= */
+
+.instagram-controls{
+    padding:
+        13px 15px 5px;
+
+    display:flex;
+
+    gap:17px;
+
+    font-size:25px;
+}
+
+.instagram-caption{
+    text-align:left;
+
+    padding:
+        4px 15px 15px;
+
+    line-height:1.6;
+
+    font-size:14px;
+}
+
+.instagram-caption strong{
+    margin-right:5px;
+}
+
+
+/* =========================================================
+   POLAROID THUMBNAILS
+========================================================= */
+
+.polaroid-strip{
+    margin-top:22px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(5,1fr);
+
+    gap:12px;
+}
+
+.polaroid{
+    position:relative;
+
+    background:white;
+
+    padding:
+        6px 6px 18px;
+
+    border-radius:3px;
+
+    box-shadow:
+        0 6px 15px
+        rgba(60,40,45,.15);
+
+    cursor:pointer;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.polaroid:nth-child(odd){
+    transform:
+        rotate(-2deg);
+}
+
+.polaroid:nth-child(even){
+    transform:
+        rotate(2deg);
+}
+
+.polaroid:hover{
+    transform:
+        translateY(-8px)
+        rotate(0deg)
+        scale(1.04);
+
+    box-shadow:
+        0 15px 30px
+        rgba(60,40,45,.25);
+}
+
+.polaroid.active{
+    transform:
+        translateY(-8px)
+        rotate(0deg)
+        scale(1.04);
+
+    box-shadow:
+        0 0 0 3px #ff8fab,
+        0 12px 25px
+        rgba(60,40,45,.2);
+}
+
+.polaroid img{
+    width:100%;
+
+    aspect-ratio:1/1;
+
+    object-fit:cover;
+
+    display:block;
+}
+
+.polaroid-number{
+    position:absolute;
+
+    bottom:3px;
+
+    left:0;
+
+    width:100%;
+
+    text-align:center;
+
+    font-size:9px;
+
+    color:#777;
+}
+
+
+/* =========================================================
+   GALLERY FOOTER
+========================================================= */
+
+.gallery-footer{
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:18px;
+
+    padding:
+        0 5px;
+}
+
+.photo-count{
+    font-size:13px;
+
+    color:#777;
+}
+
+.gallery-note{
+    font-size:12px;
+
+    color:#999;
+}
+
+
+/* =========================================================
+   AUTO SLIDE PROGRESS BAR
+========================================================= */
+
+.progress-container{
+    width:100%;
+
+    height:4px;
+
+    background:#eeeeee;
+
+    overflow:hidden;
+}
+
+.progress-bar{
+    width:0%;
+
+    height:100%;
+
+    background:#c95b7c;
+
+    animation:
+        progress 4s
+        linear
+        infinite;
+}
+
+@keyframes progress{
+
+    from{
+        width:0%;
+    }
+
+    to{
+        width:100%;
+    }
+}
+
+
+/* =========================================================
+   FINAL SURPRISE
+========================================================= */
+
+.big-gift{
+    text-align:center;
+
+    font-size:90px;
+
+    animation:
+        bigGift 1.5s
+        ease-in-out
+        infinite;
+}
+
+@keyframes bigGift{
+
+    0%,100%{
+        transform:
+            translateY(0);
+    }
+
+    50%{
+        transform:
+            translateY(-12px)
+            rotate(5deg);
+    }
+}
+
+.open-button{
+    display:block;
+
+    margin:
+        25px auto 0;
+
+    padding:
+        14px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#c95b7c;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.open-button:hover{
+    background:#b84769;
+
+    transform:
+        translateY(-3px);
+}
+
+.secret{
+    display:none;
+
+    text-align:center;
+
+    margin-top:25px;
+}
+
+.secret.show{
+    display:block;
+
+    animation:
+        appear .7s ease;
+}
+
+@keyframes appear{
+
+    from{
+        opacity:0;
+
+        transform:
+            translateY(20px);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+.secret p{
+    line-height:2;
+
+    font-size:1.05rem;
+}
+
+
+/* =========================================================
+   LIGHTBOX
+========================================================= */
+
+.lightbox{
+    position:fixed;
+
+    inset:0;
+
+    z-index:2000;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:25px;
+
+    background:
+        rgba(0,0,0,.92);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.3s;
+}
+
+.lightbox.active{
+    opacity:1;
+
+    visibility:visible;
+}
+
+.lightbox img{
+    max-width:95vw;
+
+    max-height:88vh;
+
+    object-fit:contain;
+
+    border-radius:5px;
+
+    box-shadow:
+        0 20px 70px
+        rgba(0,0,0,.5);
+}
+
+.lightbox-close{
+    position:absolute;
+
+    top:18px;
+    right:22px;
+
+    width:45px;
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:
+        rgba(255,255,255,.15);
+
+    color:white;
+
+    font-size:28px;
+
+    cursor:pointer;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:700px){
+
+    .intro-card{
+        padding:
+            35px 20px;
+    }
+
+    .intro-gift{
+        font-size:70px;
+    }
+
+    .main-card{
+        width:93%;
+
+        min-height:530px;
+
+        padding:
+            25px 15px 155px;
+    }
+
+    .cake{
+        font-size:50px;
+    }
+
+    .main-card h1{
+        font-size:
+            clamp(
+                2.5rem,
+                13vw,
+                4rem
+            );
+    }
+
+    .main-card p{
+        font-size:.9rem;
+    }
+
+    .hint{
+        font-size:.8rem;
+    }
+
+    .gifts{
+        width:94%;
+
+        bottom:17px;
+
+        gap:12px;
+    }
+
+    .gift{
+        width:82px;
+        height:82px;
+
+        font-size:45px;
+
+        border-radius:20px;
+    }
+
+    .gift:hover{
+        transform:
+            translateY(-15px)
+            scale(1.08)
+            rotate(-3deg);
+    }
+
+    .music{
+        width:48px;
+        height:48px;
+
+        top:12px;
+        right:12px;
+    }
+
+    .page-card{
+        width:96%;
+
+        padding:
+            40px 12px 22px;
+    }
+
+    .gallery-image-area{
+        aspect-ratio:
+            1 / 1;
+    }
+
+    .gallery-arrow{
+        width:38px;
+        height:38px;
+
+        font-size:19px;
+    }
+
+    .prev{
+        left:8px;
+    }
+
+    .next{
+        right:8px;
+    }
+
+    .polaroid-strip{
+        gap:7px;
+    }
+
+    .polaroid{
+        padding:
+            4px 4px 13px;
+    }
+
+    .polaroid-number{
+        font-size:7px;
+    }
+
+    .instagram-caption{
+        font-size:12px;
+    }
+
+    .gallery-note{
+        display:none;
+    }
+
+}
+
+
+@media(max-width:380px){
+
+    .gifts{
+        gap:7px;
+    }
+
+    .gift{
+        width:75px;
+        height:75px;
+
+        font-size:40px;
+    }
+
+    .polaroid-strip{
+        gap:5px;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCE MOTION
+========================================================= */
+
+@media(prefers-reduced-motion:reduce){
+
+    *,
+    *::before,
+    *::after{
+        animation-duration:
+            0.01ms !important;
+
+        animation-iteration-count:
+            1 !important;
+
+        transition-duration:
+            0.01ms !important;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     INTRO SCREEN
+========================================================= -->
+
+<div
+    class="intro"
+    id="intro">
+
+    <div class="intro-card">
+
+        <div class="intro-gift">
+            🎁
+        </div>
+
+        <h1>
+            A Little Birthday Surprise
+        </h1>
+
+        <p>
+
+            I made something special
+            for you, Amma.
+
+            <br>
+
+            Would you like to see it?
+
+        </p>
+
+        <div class="intro-buttons">
+
+            <button
+                class="yes"
+                onclick="startWebsite()">
+
+                YES ❤️
+
+            </button>
+
+            <button
+                class="no"
+                id="noButton">
+
+                NO
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     BALLOONS
+========================================================= -->
+
+<div class="balloons">
+
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+
+</div>
+
+
+
+<!-- =========================================================
+     MUSIC
+========================================================= -->
+
+<audio
+    id="music"
+    loop>
+
+    <source
+        src="music/birthday.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+
+<button
+    class="music"
+    id="musicButton"
+    onclick="toggleMusic()">
+
+    🎵
+
+</button>
+
+
+
+<!-- =========================================================
+     MAIN HOME
+========================================================= -->
+
+<div class="main">
+
+    <div class="main-card">
+
+        <div class="cake">
+            🎂
+        </div>
+
+        <h1>
+
+            Happy Birthday<br>
+            Amma ❤️
+
+        </h1>
+
+        <p>
+
+            Today is a special day
+            for a very special person.
+
+            <br>
+
+            This little surprise
+            was made especially for you.
+
+        </p>
+
+        <div class="hint">
+
+            🎁 Open the gifts below
+
+        </div>
+
+
+        <!-- THREE GIFT BOXES -->
+
+        <div class="gifts">
+
+            <button
+                class="gift"
+                onclick="openPage('messagePage')">
+
+                🎁
+
+            </button>
+
+
+            <button
+                class="gift"
+                onclick="openPage('galleryPage')">
+
+                🎁
+
+            </button>
+
+
+            <button
+                class="gift"
+                onclick="openPage('surprisePage')">
+
+                🎁
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     GIFT 1
+========================================================= -->
+
+<div
+    class="page"
+    id="messagePage">
+
+    <div class="page-card">
+
+        <button
+            class="close"
+            onclick="closePage('messagePage')">
+
+            ×
+
+        </button>
+
+
+        <h2 class="page-title">
+
+            Happy Birthday, Amma ❤️
+
+        </h2>
+
+
+        <div class="message">
+
+            <p>
+
+                ආදරණීය අම්මා,
+
+                <br><br>
+
+                අද ඔයාගේ විශේෂ දවස.
+
+                <br><br>
+
+                මගේ ජීවිතයේ මම ලබපු
+                වටිනාම තෑග්ගක් තමයි
+                ඔයා වගේ අම්මා කෙනෙක්.
+
+                <br><br>
+
+                මට ආදරය කරපු,
+                මාව බලාගත්ත,
+                මට ශක්තියක් වුණු
+                හැම මොහොතකටම
+                ගොඩක් ස්තූතියි.
+
+                <br><br>
+
+                මම හැම වෙලාවෙම
+                වචනවලින් නොකියුවත්,
+                ඔයා මට කොච්චර වටිනවද
+                කියලා මගේ හිත දන්නවා.
+
+                <br><br>
+
+                <strong>
+                    Happy Birthday, Amma! 🎂❤️
+                </strong>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     GIFT 2 — AUTO GALLERY
+========================================================= -->
+
+<div
+    class="page"
+    id="galleryPage">
+
+    <div class="page-card">
+
+        <button
+            class="close"
+            onclick="closePage('galleryPage')">
+
+            ×
+
+        </button>
+
+
+        <h2 class="page-title">
+
+            Our Little Memories 📸
+
+        </h2>
+
+
+        <div class="gallery-wrapper">
+
+
+            <!-- INSTAGRAM CARD -->
+
+            <div class="instagram-card">
+
+
+                <!-- HEADER -->
+
+                <div class="instagram-header">
+
+                    <div class="profile">
+                        ❤️
+                    </div>
+
+                    <div class="profile-info">
+
+                        <div class="profile-name">
+                            Amma ❤️
+                        </div>
+
+                        <div class="profile-sub">
+                            precious memories
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- IMAGE -->
+
+                <div class="gallery-image-area">
+
+                    <img
+                        id="galleryImage"
+                        class="gallery-image"
+                        src="images/photo1.jpg"
+                        alt="Birthday memory">
+
+
+                    <button
+                        class="gallery-arrow prev"
+                        onclick="previousPhoto()">
+
+                        ‹
+
+                    </button>
+
+
+                    <button
+                        class="gallery-arrow next"
+                        onclick="nextPhoto()">
+
+                        ›
+
+                    </button>
+
+                </div>
+
+
+                <!-- PROGRESS -->
+
+                <div class="progress-container">
+
+                    <div
+                        class="progress-bar"
+                        id="progressBar">
+
+                    </div>
+
+                </div>
+
+
+                <!-- INSTAGRAM CONTROLS -->
+
+                <div class="instagram-controls">
+
+                    <span>♡</span>
+
+                    <span>♡</span>
+
+                    <span>✈</span>
+
+                </div>
+
+
+                <!-- CAPTION -->
+
+                <div class="instagram-caption">
+
+                    <strong>
+                        Birthday memories
+                    </strong>
+
+                    A collection of little moments
+                    that mean so much. ❤️
+
+                </div>
+
+            </div>
+
+
+            <!-- POLAROIDS -->
+
+            <div
+                class="polaroid-strip"
+                id="polaroidStrip">
+
+
+                <div
+                    class="polaroid active"
+                    onclick="selectPhoto(0)">
+
+                    <img
+                        src="images/photo1.jpg"
+                        alt="Memory 1">
+
+                    <div class="polaroid-number">
+                        01
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="polaroid"
+                    onclick="selectPhoto(1)">
+
+                    <img
+                        src="images/photo2.jpg"
+                        alt="Memory 2">
+
+                    <div class="polaroid-number">
+                        02
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="polaroid"
+                    onclick="selectPhoto(2)">
+
+                    <img
+                        src="images/photo3.jpg"
+                        alt="Memory 3">
+
+                    <div class="polaroid-number">
+                        03
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="polaroid"
+                    onclick="selectPhoto(3)">
+
+                    <img
+                        src="images/photo4.jpg"
+                        alt="Memory 4">
+
+                    <div class="polaroid-number">
+                        04
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="polaroid"
+                    onclick="selectPhoto(4)">
+
+                    <img
+                        src="images/photo5.jpg"
+                        alt="Memory 5">
+
+                    <div class="polaroid-number">
+                        05
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="polaroid"
+                    onclick="selectPhoto(5)">
+
+                    <img
+                        src="images/photo6.jpg"
+                        alt="Memory 6">
+
+                    <div class="polaroid-number">
+                        06
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="polaroid"
+                    onclick="selectPhoto(6)">
+
+                    <img
+                        src="images/photo7.jpg"
+                        alt="Memory 7">
+
+                    <div class="polaroid-number">
+                        07
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="polaroid"
+                    onclick="selectPhoto(7)">
+
+                    <img
+                        src="images/photo8.jpg"
+                        alt="Memory 8">
+
+                    <div class="polaroid-number">
+                        08
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="polaroid"
+                    onclick="selectPhoto(8)">
+
+                    <img
+                        src="images/photo9.jpg"
+                        alt="Memory 9">
+
+                    <div class="polaroid-number">
+                        09
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="polaroid"
+                    onclick="selectPhoto(9)">
+
+                    <img
+                        src="images/photo10.jpg"
+                        alt="Memory 10">
+
+                    <div class="polaroid-number">
+                        10
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+
+            <div class="gallery-footer">
+
+                <div
+                    class="photo-count"
+                    id="photoCount">
+
+                    1 / 10
+
+                </div>
+
+                <div class="gallery-note">
+
+                    Auto slideshow • Click photo to enlarge ❤️
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     GIFT 3
+========================================================= -->
+
+<div
+    class="page"
+    id="surprisePage">
+
+    <div class="page-card">
+
+        <button
+            class="close"
+            onclick="closePage('surprisePage')">
+
+            ×
+
+        </button>
+
+
+        <div class="big-gift">
+            🎁
+        </div>
+
+
+        <h2 class="page-title">
+
+            One More Surprise!
+
+        </h2>
+
+
+        <p
+            style="
+                text-align:center;
+                line-height:1.9;
+            ">
+
+            There is one more little
+            message waiting for you.
+
+        </p>
+
+
+        <button
+            class="open-button"
+            onclick="openSecret()">
+
+            Open My Gift ❤️
+
+        </button>
+
+
+        <div
+            class="secret"
+            id="secret">
+
+            <p>
+
+                අම්මා,
+
+                <br><br>
+
+                ඔයාට ලෝකයේ තියෙන
+                හැම සතුටක්ම ලැබෙන්න ඕනේ.
+
+                <br><br>
+
+                හැමදාම සතුටින්,
+                නිරෝගීව,
+                ලස්සන හිනාවකින් ඉන්න.
+
+                <br><br>
+
+                ඔයා මට කරපු
+                හැම දෙයකටම
+                මම හැමදාම ස්තූතිවන්තයි.
+
+                <br><br>
+
+                <strong>
+                    Love You, Amma ❤️
+                </strong>
+
+                <br><br>
+
+                <strong>
+                    Happy Birthday! 🎂
+                </strong>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     LIGHTBOX
+========================================================= -->
+
+<div
+    class="lightbox"
+    id="lightbox"
+    onclick="closeLightbox()">
+
+    <button
+        class="lightbox-close"
+        onclick="closeLightbox()">
+
+        ×
+
+    </button>
+
+    <img
+        id="lightboxImage"
+        src=""
+        alt="Full size memory">
+
+</div>
+
+
+
+<script>
+
+/* =========================================================
+   ELEMENTS
+========================================================= */
+
+const intro =
+    document.getElementById("intro");
+
+const music =
+    document.getElementById("music");
+
+const musicButton =
+    document.getElementById("musicButton");
+
+const noButton =
+    document.getElementById("noButton");
+
+const galleryImage =
+    document.getElementById("galleryImage");
+
+const photoCount =
+    document.getElementById("photoCount");
+
+const progressBar =
+    document.getElementById("progressBar");
+
+const lightbox =
+    document.getElementById("lightbox");
+
+const lightboxImage =
+    document.getElementById("lightboxImage");
+
+
+/* =========================================================
+   START WEBSITE
+========================================================= */
+
+function startWebsite(){
+
+    intro.classList.add("hide");
+
+
+    music
+        .play()
+        .then(function(){
+
+            musicButton.textContent =
+                "🔊";
+
+        })
+        .catch(function(){
+
+            console.log(
+                "Music could not start."
+            );
+
+        });
+
+}
+
+
+/* =========================================================
+   NO BUTTON
+========================================================= */
+
+function moveNoButton(){
+
+    const margin = 15;
+
+    const width =
+        noButton.offsetWidth;
+
+    const height =
+        noButton.offsetHeight;
+
+    const maxX =
+        window.innerWidth
+        -
+        width
+        -
+        margin;
+
+    const maxY =
+        window.innerHeight
+        -
+        height
+        -
+        margin;
+
+    const x =
+        margin +
+        Math.random()
+        *
+        Math.max(
+            1,
+            maxX - margin
+        );
+
+    const y =
+        margin +
+        Math.random()
+        *
+        Math.max(
+            1,
+            maxY - margin
+        );
+
+    noButton.style.position =
+        "fixed";
+
+    noButton.style.left =
+        x + "px";
+
+    noButton.style.top =
+        y + "px";
+
+}
+
+
+noButton.addEventListener(
+    "mouseenter",
+    moveNoButton
+);
+
+
+noButton.addEventListener(
+    "touchstart",
+    function(event){
+
+        event.preventDefault();
+
+        moveNoButton();
+
+    }
+);
+
+
+noButton.addEventListener(
+    "click",
+    function(event){
+
+        event.preventDefault();
+
+        moveNoButton();
+
+    }
+);
+
+
+/* =========================================================
+   OPEN / CLOSE PAGES
+========================================================= */
+
+function openPage(id){
+
+    document
+        .getElementById(id)
+        .classList
+        .add("active");
+
+
+    /*
+       Start gallery slideshow whenever
+       gallery is opened.
+    */
+
+    if(id === "galleryPage"){
+
+        startAutoSlide();
+
+    }
+
+}
+
+
+function closePage(id){
+
+    document
+        .getElementById(id)
+        .classList
+        .remove("active");
+
+
+    if(id === "galleryPage"){
+
+        stopAutoSlide();
+
+    }
+
+}
+
+
+/* =========================================================
+   CLICK OUTSIDE
+========================================================= */
+
+document
+    .querySelectorAll(".page")
+    .forEach(function(page){
+
+        page.addEventListener(
+            "click",
+            function(event){
+
+                if(
+                    event.target === page
+                ){
+
+                    page
+                        .classList
+                        .remove("active");
+
+
+                    if(
+                        page.id ===
+                        "galleryPage"
+                    ){
+
+                        stopAutoSlide();
+
+                    }
+
+                }
+
+            }
+        );
+
+    });
+
+
+/* =========================================================
+   ESC KEY
+========================================================= */
+
+document.addEventListener(
+    "keydown",
+    function(event){
+
+        if(
+            event.key === "Escape"
+        ){
+
+            document
+                .querySelectorAll(".page")
+                .forEach(function(page){
+
+                    page
+                        .classList
+                        .remove("active");
+
+                });
+
+            stopAutoSlide();
+
+            closeLightbox();
+
+        }
+
+    }
+);
+
+
+/* =========================================================
+   GALLERY PHOTOS
+========================================================= */
+
+const photos = [
+
+    "images/photo1.jpg",
+    "images/photo2.jpg",
+    "images/photo3.jpg",
+    "images/photo4.jpg",
+    "images/photo5.jpg",
+    "images/photo6.jpg",
+    "images/photo7.jpg",
+    "images/photo8.jpg",
+    "images/photo9.jpg",
+    "images/photo10.jpg"
+
+];
+
+
+let currentPhoto = 0;
+
+let autoSlide = null;
+
+
+/* =========================================================
+   CHANGE PHOTO
+========================================================= */
+
+function changePhoto(){
+
+    galleryImage.classList.add(
+        "changing"
+    );
+
+
+    setTimeout(function(){
+
+        galleryImage.src =
+            photos[currentPhoto];
+
+        galleryImage.classList.remove(
+            "changing"
+        );
+
+    },150);
+
+
+    photoCount.textContent =
+        (currentPhoto + 1)
+        +
+        " / "
+        +
+        photos.length;
+
+
+    document
+        .querySelectorAll(".polaroid")
+        .forEach(function(
+            item,
+            index
+        ){
+
+            item.classList.toggle(
+                "active",
+                index === currentPhoto
+            );
+
+        });
+
+
+    /*
+       Restart progress bar animation
+    */
+
+    progressBar.style.animation =
+        "none";
+
+    progressBar.offsetHeight;
+
+    progressBar.style.animation =
+        "progress 4s linear";
+
+
+}
+
+
+/* =========================================================
+   SELECT PHOTO
+========================================================= */
+
+function selectPhoto(index){
+
+    currentPhoto = index;
+
+    changePhoto();
+
+    restartAutoSlide();
+
+}
+
+
+/* =========================================================
+   NEXT PHOTO
+========================================================= */
+
+function nextPhoto(){
+
+    currentPhoto++;
+
+    if(
+        currentPhoto >= photos.length
+    ){
+
+        currentPhoto = 0;
+
+    }
+
+    changePhoto();
+
+}
+
+
+/* =========================================================
+   PREVIOUS PHOTO
+========================================================= */
+
+function previousPhoto(){
+
+    currentPhoto--;
+
+    if(
+        currentPhoto < 0
+    ){
+
+        currentPhoto =
+            photos.length - 1;
+
+    }
+
+    changePhoto();
+
+}
+
+
+/* =========================================================
+   START AUTO SLIDESHOW
+========================================================= */
+
+function startAutoSlide(){
+
+    stopAutoSlide();
+
+
+    /*
+       4 seconds per image
+    */
+
+    autoSlide =
+        setInterval(
+            function(){
+
+                nextPhoto();
+
+            },
+            4000
+        );
+
+
+    /*
+       Start progress bar
+    */
+
+    progressBar.style.animation =
+        "none";
+
+    progressBar.offsetHeight;
+
+    progressBar.style.animation =
+        "progress 4s linear";
+
+}
+
+
+/* =========================================================
+   STOP AUTO SLIDESHOW
+========================================================= */
+
+function stopAutoSlide(){
+
+    if(autoSlide){
+
+        clearInterval(
+            autoSlide
+        );
+
+        autoSlide = null;
+
+    }
+
+}
+
+
+/* =========================================================
+   RESTART AFTER MANUAL CLICK
+========================================================= */
+
+function restartAutoSlide(){
+
+    startAutoSlide();
+
+}
+
+
+/* =========================================================
+   FULLSCREEN PHOTO
+========================================================= */
+
+galleryImage.addEventListener(
+    "click",
+    function(){
+
+        lightboxImage.src =
+            photos[currentPhoto];
+
+        lightbox.classList.add(
+            "active"
+        );
+
+        /*
+           Stop slideshow while
+           viewing fullscreen.
+        */
+
+        stopAutoSlide();
+
+    }
+);
+
+
+function closeLightbox(){
+
+    lightbox.classList.remove(
+        "active"
+    );
+
+
+    /*
+       Resume slideshow if gallery
+       is still open.
+    */
+
+    const galleryOpen =
+        document
+            .getElementById("galleryPage")
+            .classList
+            .contains("active");
+
+
+    if(galleryOpen){
+
+        startAutoSlide();
+
+    }
+
+}
+
+
+/* =========================================================
+   SECRET GIFT
+========================================================= */
+
+function openSecret(){
+
+    document
+        .getElementById("secret")
+        .classList
+        .add("show");
+
+    createConfetti();
+
+}
+
+
+/* =========================================================
+   CONFETTI
+========================================================= */
+
+function createConfetti(){
+
+    const symbols = [
+        "♥",
+        "♡",
+        "✦",
+        "✧",
+        "✿",
+        "❀"
+    ];
+
+
+    for(
+        let i = 0;
+        i < 45;
+        i++
+    ){
+
+        const piece =
+            document.createElement(
+                "div"
+            );
+
+
+        piece.textContent =
+            symbols[
+                Math.floor(
+                    Math.random()
+                    *
+                    symbols.length
+                )
+            ];
+
+
+        piece.style.position =
+            "fixed";
+
+
+        piece.style.zIndex =
+            "3000";
+
+
+        piece.style.left =
+            Math.random()
+            *
+            100
+            +
+            "vw";
+
+
+        piece.style.top =
+            "-20px";
+
+
+        piece.style.fontSize =
+            (
+                15 +
+                Math.random()*20
+            )
+            +
+            "px";
+
+
+        document.body
+            .appendChild(piece);
+
+
+        const duration =
+            1800 +
+            Math.random()*2500;
+
+
+        piece.animate(
+
+            [
+
+                {
+                    transform:
+                        "translateY(0) rotate(0deg)",
+
+                    opacity:1
+                },
+
+                {
+                    transform:
+                        "translateY(110vh) rotate(720deg)",
+
+                    opacity:0
+                }
+
+            ],
+
+            {
+
+                duration:
+                    duration,
+
+                easing:
+                    "ease-out"
+
+            }
+
+        );
+
+
+        setTimeout(
+            function(){
+
+                piece.remove();
+
+            },
+            duration
+        );
+
+    }
+
+}
+
+
+/* =========================================================
+   MUSIC
+========================================================= */
+
+function toggleMusic(){
+
+    if(
+        music.paused
+    ){
+
+        music
+            .play()
+            .then(function(){
+
+                musicButton.textContent =
+                    "🔊";
+
+            });
+
+    }
+    else{
+
+        music.pause();
+
+        musicButton.textContent =
+            "🎵";
+
+    }
+
+}
+
+
+/* =========================================================
+   PRELOAD IMAGES
+========================================================= */
+
+photos.forEach(
+    function(src){
+
+        const image =
+            new Image();
+
+        image.src = src;
+
+    }
+);
+
+</script>
+
+</body>
+
+</html>
+
